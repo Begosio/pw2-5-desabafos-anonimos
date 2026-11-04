@@ -5,6 +5,7 @@ import jakarta.persistence.*;
 import lombok.*;
 
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 @Builder
 @Getter
@@ -30,5 +31,5 @@ public class MensagemAcolhimento {
     @Column(name = "respondida")
     private boolean respondida;
     @Column(name = "data_envio")
-    private LocalDate dataEnvio;
+    private LocalDateTime dataEnvio;
 }

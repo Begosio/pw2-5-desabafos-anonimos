@@ -8,6 +8,6 @@ create Table MensagemAcolhimento(
     assunto VARCHAR(100),
     turma_origem varchar(50),
     grau_urgencia VARCHAR(50),
-    respondida BOOLEAN,
+    respondida bit,
     data_envio DATETIME2(6)
 );
