@@ -11,3 +11,7 @@ create Table MensagemAcolhimento(
     respondida bit,
     data_envio DATETIME2(6)
 );
+
+insert into MensagemAcolhimento values('Content Mensagem', 'Content Mensagem', '2B', 'ALTA', 1, GETDATE());
+
+select * from MensagemAcolhimento;
